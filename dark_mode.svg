@@ -66,7 +66,7 @@ text, tspan {white-space: pre;}
 <tspan x="535" y="370" class="cc">. </tspan>
 <tspan x="535" y="390">- Account Overview</tspan> -————————————————————————————
 <tspan x="535" y="410" class="cc">. </tspan><tspan class="key">Member Since</tspan>:<tspan class="cc" id="member_since_dots">. </tspan><tspan class="value" id="member_since">July 2022</tspan>
-<tspan x="535" y="430" class="cc">. </tspan><tspan class="key">Account Age</tspan>:<tspan class="cc" id="account_age_dots"></tspan><tspan class="value" id="account_age">4 yrs, 4 mos</tspan>
+<tspan x="535" y="430" class="cc">. </tspan><tspan class="key">Account Age</tspan>:<tspan class="cc" id="account_age_dots"></tspan><tspan class="value" id="account_age">4 yrs, 5 mos</tspan>
 <tspan x="535" y="450" class="cc">. </tspan><tspan class="key">Automation</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">GitHub Actions Bot</tspan>
 <tspan x="535" y="470" class="cc">. </tspan><tspan class="key">Sync Frequency</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">Daily Scheduled Build</tspan>
 <tspan x="535" y="490" class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Active Development</tspan>
